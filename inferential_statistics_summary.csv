@@ -1,0 +1,6 @@
+Test,Mean,Lower CI,Upper CI,Statistic,P-Value,Categories,Degrees of Freedom
+Confidence Interval (95%),59.76,59.02,60.51,0.0,0.0,None,3899
+One-Sample t-Test (mu = 60),59.76,0.0,0.0,-0.6213,0.5344,None,3899
+Two-Sample Independent t-Test (Gender),0.0,0.0,0.0,-0.8821,0.3778,"Male, Female",3898
+One-Way ANOVA (Category),0.0,0.0,0.0,2.1397,0.1179,"Clothing, Footwear, Outerwear",2
+Chi-Square Test of Independence (Gender vs Category),0.0,0.0,0.0,0.5984,0.8968,Gender x Category,3

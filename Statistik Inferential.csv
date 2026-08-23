@@ -1,0 +1,6 @@
+Test,Mean,Lower CI,Upper CI,Statistic,P-Value,Categories,Degrees of Freedom
+Confidence Interval,59.76,59.02,60.51,0.0,0.0,None,0
+One-sample t-test,0.0,0.0,0.0,-0.6213,0.5344,None,0
+Two-sample t-test,0.0,0.0,0.0,-0.8821,0.3778,None,0
+ANOVA,0.0,0.0,0.0,2.1397,0.1179,"Clothing, Footwear, Outerwear",0
+Chi-Square,0.0,0.0,0.0,0.5984,0.8968,None,3
